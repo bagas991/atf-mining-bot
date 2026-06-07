@@ -1,0 +1,51 @@
+# ══════════════════════════════════════════════════════════════
+#  ATF Mining Bot — Configuration
+# ══════════════════════════════════════════════════════════════
+
+# Telegram API (dapatkan gratis dari https://my.telegram.org)
+telegram:
+  api_id: YOUR_API_ID
+  api_hash: "YOUR_API_HASH"
+
+# Bot target
+bot:
+  username: "ATF_AIRDROP_bot"
+  base_url: "https://atfminers.asloni.online/miner"
+
+# Pengaturan cycle
+cycle:
+  interval_seconds: 3600          # jeda antar cycle (detik)
+  task_verify_wait: 35            # tunggu sebelum claim task (detik)
+  boost_target_hours: 24          # target freeze extension (jam)
+  max_boosts: 8                   # max boost per cycle
+  boost_delay: 10                 # jeda antar boost (detik)
+
+# Tasks
+tasks:
+  repeatable:
+    - website_visit
+    - youtube_like_comment
+    - twitter_retweet
+  one_time:
+    - youtube_subscribe
+    - twitter_follow
+    - telegram_join
+    - telegram_join_fa
+  telegram_channels:
+    telegram_join: "AI_TRADING_FOREX"
+    telegram_join_fa: "ATFFARSI"
+
+# Proxy (opsional — hapus/disable jika tidak pakai)
+proxy:
+  enabled: false
+  protocol: "socks5"
+  host: "us.1024proxy.io"
+  port: 3000
+  base_user: "YOUR_PROXY_USER"
+  password: "YOUR_PROXY_PASS"
+
+# Notifier (opsional — kirim notif ke Telegram)
+notifier:
+  enabled: false
+  bot_token: "YOUR_BOT_TOKEN"
+  chat_id: "YOUR_CHAT_ID"

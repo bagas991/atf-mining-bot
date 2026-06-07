@@ -1,0 +1,4 @@
+httpx[http2]>=0.25.0
+telethon>=1.30.0
+pyyaml>=6.0
+pysocks>=1.7.1

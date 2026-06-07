@@ -1,0 +1,25 @@
+# Sessions & data
+sessions/
+data/
+*.session
+*.session-journal
+*.session-shm
+*.session-wal
+
+# Config with real credentials
+config/settings.yaml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
